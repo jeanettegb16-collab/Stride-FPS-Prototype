@@ -98,7 +98,7 @@ namespace Stride_FPS_Prototype.Gameplay
             GameState.AddKill();
 
             if (DespawnOnDeath)
-                Enabled = false;
+                Entity.Scene = null;
         }
     }
 }

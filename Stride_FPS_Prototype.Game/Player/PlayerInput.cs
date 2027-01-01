@@ -160,7 +160,7 @@ namespace Stride_FPS_Prototype.Player
                     isJumping = true;
                 JumpEventKey.Broadcast(isJumping);
 
-                var isSprinting = Input.IsGamePadButtonDownAny(GamePadButton.LeftStickClick);
+                var isSprinting = Input.IsGamePadButtonDownAny(GamePadButton.LeftThumb);
                 if (KeysSprint.Any(key => Input.IsKeyDown(key)))
                     isSprinting = true;
                 SprintEventKey.Broadcast(isSprinting);

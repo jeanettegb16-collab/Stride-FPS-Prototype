@@ -46,12 +46,13 @@ namespace Stride_FPS_Prototype.Gameplay
                 return;
 
             collected = true;
-            Enabled = false;
 
             if (ScoreOnPickup > 0)
                 GameState.AddScore(ScoreOnPickup);
 
             Collected?.Invoke(this);
+            if (CollectOnce)
+                Entity.Scene = null;
         }
     }
 }

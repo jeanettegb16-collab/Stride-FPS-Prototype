@@ -1,6 +1,6 @@
 # Stride FPS Prototype
 
-**Work in progress: this project currently does not build or provide a verified playable game.** It was created from the official Stride FPS starter. Gameplay scripts and the editable scene are unfinished; no gameplay, editor, performance or fresh-clone acceptance tests have been completed.
+**Work in progress: this project does not yet provide a verified playable game.** It was created from the official Stride FPS starter. The local Debug build succeeds, but gameplay scripts and the editable scene are unfinished; gameplay, editor, performance and fresh-clone runtime acceptance tests have not been completed.
 
 ## Requirements
 
@@ -20,9 +20,9 @@ scripts\run.cmd
 
 Alternatively run `scripts\build.cmd`. Launch requires a successful build; the generated executable is expected under `Bin\Windows\Debug\`. These commands are not yet verified on a fresh clone.
 
-## Known build errors
+## Previous build errors
 
-A local `dotnet build Stride_FPS_Prototype.slnx --no-restore` failed with:
+The initial published work-in-progress commit failed to build with the errors below. They were corrected in a subsequent commit; a local Debug build now succeeds:
 
 - CS0103: `Enabled` is not defined in `Stride_FPS_Prototype.Game/Gameplay/Keycard.cs:49` and `EnemyController.cs:101`.
 - CS0117: `GamePadButton.LeftStickClick` is not defined in `Stride_FPS_Prototype.Game/Player/PlayerInput.cs:163`.
