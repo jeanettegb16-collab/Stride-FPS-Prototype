@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Stride_FPS_Prototype.Game/Stride_FPS_Prototype.Game.csproj" />
+  <Project Path="Stride_FPS_Prototype.Windows/Stride_FPS_Prototype.Windows.csproj" DefaultStartup="true" />
+</Solution>

@@ -1,0 +1,15 @@
+!Model
+Id: BFB2F1BB-6D16-460F-8E38-917FA356D194
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Models/Wall0x2x2.fbx
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2a4c62502d84612cd0bc56d6d0bc56d6:
+        Name: GridMT
+        MaterialInstance:
+            Material: 9A9BC043-19F8-4E26-9E94-7D5FF95618E0:Materials/GridMT
+Modifiers: {}
+~SourceHashes:
+    934a8677a9509b19ad4decafd861414e~../../Resources/Models/Wall0x2x2.fbx: 7c4c75fbf2e977a1afe3808fcb0c7208

@@ -1,0 +1,43 @@
+# Build outputs and generated caches
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+.stride/
+*.stride
+*.ide
+*.ide-wal
+*.ide-shm
+*.cache
+*.tmp
+*.log
+*.binlog
+TestResults/
+coverage/
+
+# Editor and machine-specific settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.local
+*.local.json
+.local/
+UserSettings/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets and local tool installations
+.env
+.env.*
+secrets.json
+*.pfx
+*.p12
+*.key
+*.keystore
+*.pem
+tools/local/
+*.nupkg

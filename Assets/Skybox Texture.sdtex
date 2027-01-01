@@ -1,0 +1,7 @@
+!Texture
+Id: 77A1BBC8-5F1C-4431-B5B1-9DF383D9D1B6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../Resources/skybox_texture_hdr.dds
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

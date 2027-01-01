@@ -1,0 +1,38 @@
+!PrefabAsset
+Id: 1FEFF851-424C-4F4D-80CD-8DC66A681051
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! B6C75011-E66F-42E9-9449-496B4E8B059F
+    Parts:
+        -   Entity:
+                Id: B6C75011-E66F-42E9-9449-496B4E8B059F
+                Name: GridBase10x10
+                Components:
+                    4eecb3c27affe3478bcc584553d59e41: !TransformComponent
+                        Id: BBDD092D-8344-4495-84FB-D5BF7BE852A2
+                        Position: {X: 5.0, Y: 0.0, Z: 5.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    7c901dfed21c864283aa0639481520b1: !ModelComponent
+                        Id: 4949F07B-7E84-4E48-ACDF-5D128A7CF8FA
+                        Model: 8181416B-35AA-4197-8D9D-9BA304F4FAEF:Models/GridBase10x10
+                        Materials: {}
+                    e892de73aae78041aa74ca19b0b9f867: !StaticColliderComponent
+                        Id: F4F44924-4D65-4215-A04C-352C52AC7AE0
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            6f9d4e7e5147bf47ad510aa5f27d122b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 10.0, Y: 0.3, Z: 10.0}
+                                LocalOffset: {X: 0.0, Y: -0.15, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}

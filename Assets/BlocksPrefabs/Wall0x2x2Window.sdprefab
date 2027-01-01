@@ -1,0 +1,54 @@
+!PrefabAsset
+Id: 60B18A99-C006-46DB-874A-DE3257CE094A
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! C1CB25F2-B7EF-4ABB-B6E4-B77025582770
+    Parts:
+        -   Entity:
+                Id: C1CB25F2-B7EF-4ABB-B6E4-B77025582770
+                Name: Wall0x2x2Window
+                Components:
+                    9bd6c2826922c24ba23d41e3a7a958f6: !TransformComponent
+                        Id: 8D15A192-5EC1-46C4-9FFE-9FE10DEC592D
+                        Position: {X: 0.0, Y: 1.0, Z: 0.99999976}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    4d58a9788f77724c823418b8b7f17537: !ModelComponent
+                        Id: 15675655-263D-4CA9-B302-8E23CA46A1E4
+                        Model: 4653A7AF-B212-49A9-AB18-5875252C8A59:Models/Wall0x2x2Window
+                        Materials:
+                            ec9522ed2e91694abd8663b5b8ada228~0: 5003F72C-AF89-452A-A2D4-9E12BEB639DA:Materials/GridMTWall
+                    7788b92a4ec3be43bb9617ff231cfb59: !StaticColliderComponent
+                        Id: 57573106-11F6-4174-98E8-A943D9C05D0E
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            02c03fd947c2e1468d3e1fe2ca768387: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 2.0, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.7}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f982fb30997ac941a73e5c7767ed01f9: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 1.0, Z: 2.0}
+                                LocalOffset: {X: 0.0, Y: -0.5, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            afa4ce0d96d4094f8b413d52efe7b5f9: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 2.0, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: -0.7}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            d306ade91c92ed44945fb556fc585898: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 0.4, Z: 2.0}
+                                LocalOffset: {X: 0.0, Y: 0.8, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}

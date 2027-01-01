@@ -1,0 +1,8 @@
+!Texture
+Id: A83AE8DD-A265-40BF-B1D1-8D87A7AD3933
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/Hit01.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+IsStreamable: false

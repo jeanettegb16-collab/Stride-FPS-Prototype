@@ -1,0 +1,8 @@
+!Texture
+Id: 55E3C34F-C0EC-480E-9B46-79648CD51500
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/Smoke02.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+IsStreamable: false

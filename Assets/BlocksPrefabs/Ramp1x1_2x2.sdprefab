@@ -1,0 +1,36 @@
+!PrefabAsset
+Id: E317A4E3-2C61-435E-9BCF-54C0331E5628
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! 559FA2FB-3717-4F90-8EC2-3047F7603B05
+    Parts:
+        -   Entity:
+                Id: 559FA2FB-3717-4F90-8EC2-3047F7603B05
+                Name: Ramp1x1_2x2
+                Components:
+                    cfce75d38d66e24fae426d1f40aa4f8a: !TransformComponent
+                        Id: E07031BD-9AA7-4DAD-B4BE-A674DAA9E479
+                        Position: {X: 0.5, Y: 0.25, Z: 1.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f37bc5fdfb615b449c53b27bf6cd774c: !ModelComponent
+                        Id: 42AF7BE6-E6A3-4B8D-8A20-30C48D54D55D
+                        Model: 7691CF3D-65DA-4A78-992A-0C74CBD3336D:Models/Ramp1x1_2x2
+                        Materials:
+                            74dc3e7c6e633f46a3801edd86a197dd~0: 3594C943-FBDD-4599-9090-6FD01ACEEC22:Materials/GridMTStairs
+                    dc14c0a2cfc23c4888d690b32f62969d: !StaticColliderComponent
+                        Id: B4B7F3AA-8015-43EF-AC24-FB1ACDB27A69
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d3bac6d7e45a544588ebd5170d5258b4: !ColliderShapeAssetDesc
+                                Shape: ECC62CEF-CE44-4B75-9BF1-FB9DA7EDF98F:CollisionMeshes/Ramp1x1_2x2

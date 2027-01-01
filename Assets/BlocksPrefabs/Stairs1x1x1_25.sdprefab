@@ -1,0 +1,36 @@
+!PrefabAsset
+Id: C5282245-F3C4-41D8-B524-84B7F8252537
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! 3D7CEBE7-4A29-4F94-A0E9-8C2D614CE114
+    Parts:
+        -   Entity:
+                Id: 3D7CEBE7-4A29-4F94-A0E9-8C2D614CE114
+                Name: Stairs1x1x1_25
+                Components:
+                    4292b7de85fd48479bb9156dc6413501: !TransformComponent
+                        Id: 63972B46-C5F8-49F1-80FF-C5464D3ACF5C
+                        Position: {X: 0.49999905, Y: 0.5, Z: 0.625}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    d7981c98da15b540be8fd89a04a982f0: !ModelComponent
+                        Id: 9B869D95-9F92-4CEF-B0C1-7750BEE54E1D
+                        Model: 0B882F35-3E71-45C3-9DCF-314353148884:Models/Stairs1x1x1_25
+                        Materials:
+                            74dc3e7c6e633f46a3801edd86a197dd~0: 3594C943-FBDD-4599-9090-6FD01ACEEC22:Materials/GridMTStairs
+                    3f1956df049c7a4ea6bb02ca241d9c1e: !StaticColliderComponent
+                        Id: 2F8FCD47-09B6-4205-B2DE-9D6E5EADE0D7
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ac4e8831eab87b45ac8f9d9e46be95dd: !ColliderShapeAssetDesc
+                                Shape: 37581528-8A2B-4D8F-8133-CAE19BE7007F:CollisionMeshes/Stairs1x1x1_25

@@ -1,0 +1,39 @@
+!PrefabAsset
+Id: 2518143E-71D7-4128-9990-1DD4B9E426F5
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! 6A85639C-4FB4-4099-87C4-BB2AB10989BE
+    Parts:
+        -   Entity:
+                Id: 6A85639C-4FB4-4099-87C4-BB2AB10989BE
+                Name: Wall0x2x2
+                Components:
+                    674fdd1fb2513d41ab88936773660929: !TransformComponent
+                        Id: D76C57A8-418C-4B25-8FE5-E4535356C4D5
+                        Position: {X: -2.3841858E-07, Y: 1.0, Z: 1.0000002}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    1eb30501755fc348875ac99fdd5672d7: !ModelComponent
+                        Id: 7BAA4778-D7C7-475C-8A97-711389D68571
+                        Model: BFB2F1BB-6D16-460F-8E38-917FA356D194:Models/Wall0x2x2
+                        Materials:
+                            ec9522ed2e91694abd8663b5b8ada228~0: 5003F72C-AF89-452A-A2D4-9E12BEB639DA:Materials/GridMTWall
+                    e15b531c136aed41902227e77c631556: !StaticColliderComponent
+                        Id: BAA7CAE7-CF8C-4E33-8EE6-39B5B7A73ADF
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            9df49bef003d024fa22c1f610efca013: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 2.0, Z: 2.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}

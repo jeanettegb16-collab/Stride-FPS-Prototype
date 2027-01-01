@@ -1,0 +1,7 @@
+!Texture
+Id: 0B1D3233-7D6C-4546-B053-B06C3A7DC9B5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/normalmapUpper.png
+Type: !NormalMapTextureType {}
+IsStreamable: false

@@ -1,0 +1,16 @@
+!ColliderShapeAsset
+Id: ECC62CEF-CE44-4B75-9BF1-FB9DA7EDF98F
+SerializedVersion: {Stride: 4.0.0.0}
+Tags: []
+ColliderShapes:
+    dd1b93604c80c24fa67766d259000d5f: !ConvexHullColliderShapeDesc
+        ConvexHulls: null
+        ConvexHullsIndices: null
+        Model: 7691CF3D-65DA-4A78-992A-0C74CBD3336D:Models/Ramp1x1_2x2
+        LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+        LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        Scaling: {X: 1.0, Y: 1.0, Z: 1.0}
+        Margin: 0.04
+        Decomposition:
+            MinimumVolumePercentErrorAllowed: 0.9999999776482582
+            Enabled: false
